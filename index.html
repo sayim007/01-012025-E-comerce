@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>This is my navber</title>
+    <link rel="shortcut icon" href="assets/images/solo.jpg" type="image/x-icon">
+    <!-- bootstrap cdn link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <!-- navication section start -->
+      <nav>
+        <div class="logo">
+          <a href="index.html">
+            <h3>Navbar</h3>
+          </a>
+        </div>
+        <div class="search">
+          <div class="navication-section">
+            <a href="index.html"> Home </a>
+            <a href="contact.html"> contsct us </a>
+            <a href="about.html"> about us </a>
+            <a href="services.html"> services </a>
+          </div>
+          <form action="">
+            <input type="text" placeholder="search here" />
+            <button type="submit">search</button>
+          </form>
+        </div>
+      </nav>
+      <!-- navication section end -->
+      <!-- carousel section start -->
+      <div
+        id="carouselExampleAutoplaying"
+        class="carousel slide mt-3"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/images/solo.jpg" class="d-block w-100 rounded" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/team.jpg" class="d-block w-100 rounded" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/Work.jpg" class="d-block w-100 rounded" alt="..." />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!-- carousel section end -->
+    </header>
+    <main>
+      <!-- hero section -->
+      <section
+        class="hero-section bg-primary text-white text-center rounded mt-3 p-5"
+      >
+        <h1>Welcome to Our Website</h1>
+        <p>Your success is our priority. Explore our services and offerings.</p>
+      </section>
+      <!-- hero section end -->
+      <!-- about page content -->
+      <div class="row">
+        <div class="col p-5">
+          <h2>What we do</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+            Perspiciatis, sit laudantium. Vel quam dolorum, molestias minus eum
+            nam facilis ipsum fuga voluptatum quis magni sapiente esse fugiat
+            possimus asperiores saepe!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus
+            mollitia et praesentium sequi hic explicabo alias quas dolores
+            soluta amet non rem ipsam ea molestias dignissimos harum, ducimus
+            doloremque quisquam.
+          </p>
+        </div>
+        <div class="col p-5">
+          <img
+            src="assets/images/solo.jpg"
+            alt="About Us"
+            class="img-fluid rounded"
+          />
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p class="text-center rounded p-3 bg-dark text-white mb-0">
+        &copy; 2025 Navbar. All rights reserved.
+      </p>
+    </footer>
+    <!-- js bootstrap cdn link -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
